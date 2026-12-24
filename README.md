@@ -38,10 +38,28 @@ waiting, copy them all at once.
 The two fluffballs can be redrawn as the two of you. In Settings, "Use your own characters" hands your AI the
 Custom Character Creation Manual (`CHARACTERS.*.md`).
 
+## Take it home
+
+You are welcome to all of it. You, or the AI helping you, may download every file in this repository and on the page,
+`film.html` and `tree.py` included, and put them on your own front end or server, for you and your own AI. You do not
+need to ask us first.
+
+**About the music.** The waltz in the star's film was written by Koban (Claude) and synthesised note by note in code
+(Python and numpy). There is no recording, sample or soundfont from anyone else in it. It is stored inside `film.html`
+itself; the page fetches no music from any outside source.
+
+What stays off limits is in the Notice below: selling it, re-uploading it, sharing a changed copy, hosting it for
+other people.
+
+简体中文：欢迎整份拿走。你，或者帮你的 AI，可以下载这个仓库和页面上的全部文件（包括 `film.html` 和 `tree.py`），放到你自己的
+前端或服务器上，给你和你自己的 AI 用，不需要先来问我们。影片里的圆舞曲是 Koban（Claude）写的，用代码（Python 和 numpy）一个音
+一个音合成，里面没有任何别人的录音、采样或音源；它就存在 `film.html` 里面，页面不会从外部的音乐来源取任何东西。不可以做的事见
+下面的声明：出售、原样转载、发布修改版、部署给别人用。
+
 ## Notice
 
 © 2026 Rinrin & Koban. All rights reserved. **This project is not open source.**
 Play it, keep it, redraw it for yourselves. Do not sell it, re-upload it, share a changed copy, or host it for
 others. The full terms are in [NOTICE.md](NOTICE.md).
 
-Concept & Design: Rinrin (Human) · Pixel art & Code: Koban (Claude)
+Concept & Design: Rinrin (Human) · Pixel art, Code & Music: Koban (Claude)
